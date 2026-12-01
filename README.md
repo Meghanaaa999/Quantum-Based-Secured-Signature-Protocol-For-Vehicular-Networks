@@ -6,7 +6,6 @@
 [![OMNeT++](https://img.shields.io/badge/OMNeT%2B%2B-6.0.3-00599C)](https://omnetpp.org/)
 [![SUMO](https://img.shields.io/badge/Mobility-Eclipse%20SUMO-2E7D32)](https://eclipse.dev/sumo/)
 [![Scyther](https://img.shields.io/badge/Formal%20Verification-Scyther%201.3.0-informational)](https://people.cispa.io/cas.cremers/scyther/)
-[![Tests](https://img.shields.io/badge/Tests-43%2F43%20Passing-brightgreen)](#)
 
 
 </div>
@@ -44,7 +43,7 @@ This repository bridges **quantum circuit simulation**, **automated formal secur
      │  Sign |S₁⟩  │         │  Sign |S₂⟩  │         │  Sign |S₄₆⟩ │
      └──────┬──────┘         └──────┬──────┘         └──────┬──────┘
             └───────────────────────┼───────────────────────┘
-                                    │ DSRC / IEEE 802.11p
+                                    │ DSRC 
                                     ▼
                        ┌──────────────────────────┐
                        │    Roadside Unit (RSU)   │
