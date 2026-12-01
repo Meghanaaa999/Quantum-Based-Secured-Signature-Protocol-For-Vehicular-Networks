@@ -1,10 +1,4 @@
-# Secure Quantum Aggregate Signature Scheme for VANETs
-
-Implementation of:
-
-> S. Prajapat, D. Kumar, M. S. Hossain, "Secure quantum aggregate signature scheme
-> for vehicular ad-hoc networks", *Vehicular Communications* 56 (2025) 100974.
-> https://doi.org/10.1016/j.vehcom.2025.100974
+# Quantum Secure Signatues Protocol For Vehicular Networks
 
 ## System model
 
