@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-24 16:36:42.229942 by Eclipse SUMO randomTrips.py v1_28_0+0000-daf91b55789
+<configuration>
+    <net-file value="C:\Users\tonda\OneDrive\Documents\Default Project\omnetpp\sumo\work\city.net.xml"/>
+    <output-trip-file value="C:\Users\tonda\OneDrive\Documents\Default Project\omnetpp\sumo\work\city.trips.xml"/>
+    <route-file value="C:\Users\tonda\OneDrive\Documents\Default Project\omnetpp\sumo\work\city.rou.xml"/>
+    <min-distance value="500.0"/>
+    <end value="4.0"/>
+    <period value="0.0727"/>
+</configuration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <trip id="0" depart="0.00" from="D4D3" to="A1A2"/>
+    <trip id="1" depart="0.07" from="B4B5" to="B2C2"/>
+    <trip id="2" depart="0.15" from="E1F1" to="D5E5"/>
+    <trip id="3" depart="0.22" from="F1F0" to="A3B3"/>
+    <trip id="4" depart="0.29" from="C3C2" to="A1A2"/>
+    <trip id="5" depart="0.36" from="B2C2" to="D0C0"/>
+    <trip id="6" depart="0.44" from="D4D5" to="D1D2"/>
+    <trip id="7" depart="0.51" from="B2C2" to="D2E2"/>
+    <trip id="8" depart="0.58" from="E4D4" to="A0A1"/>
+    <trip id="9" depart="0.65" from="E3F3" to="E0E1"/>
+    <trip id="10" depart="0.73" from="F3F4" to="C0D0"/>
+    <trip id="11" depart="0.80" from="E5D5" to="D3D2"/>
+    <trip id="12" depart="0.87" from="D1D0" to="F4F3"/>
+    <trip id="13" depart="0.95" from="C2B2" to="D1E1"/>
+    <trip id="14" depart="1.02" from="E5F5" to="D2D3"/>
+    <trip id="15" depart="1.09" from="E0F0" to="A2A1"/>
+    <trip id="16" depart="1.16" from="D4D3" to="C1C2"/>
+    <trip id="17" depart="1.24" from="C1D1" to="B2B3"/>
+    <trip id="18" depart="1.31" from="B4B3" to="F3E3"/>
+    <trip id="19" depart="1.38" from="B1B0" to="E1E2"/>
+    <trip id="20" depart="1.45" from="F5E5" to="D4D3"/>
+    <trip id="21" depart="1.53" from="E5D5" to="E3D3"/>
+    <trip id="22" depart="1.60" from="B5C5" to="B4B3"/>
+    <trip id="23" depart="1.67" from="B2B3" to="F3F2"/>
+    <trip id="24" depart="1.74" from="F0F1" to="B5C5"/>
+    <trip id="25" depart="1.82" from="F2E2" to="C4C5"/>
+    <trip id="26" depart="1.89" from="D2C2" to="B4A4"/>
+    <trip id="27" depart="1.96" from="D2E2" to="F1F0"/>
+    <trip id="28" depart="2.04" from="F5F4" to="D0D1"/>
+    <trip id="29" depart="2.11" from="A3B3" to="A2A1"/>
+    <trip id="30" depart="2.18" from="A4B4" to="D4C4"/>
+    <trip id="31" depart="2.25" from="E3E4" to="C3C2"/>
+    <trip id="32" depart="2.33" from="F5F4" to="D1C1"/>
+    <trip id="33" depart="2.40" from="A0B0" to="E1E0"/>
+    <trip id="34" depart="2.47" from="D5E5" to="D1D0"/>
+    <trip id="35" depart="2.54" from="B4B3" to="D4D3"/>
+    <trip id="36" depart="2.62" from="A4B4" to="C3D3"/>
+    <trip id="37" depart="2.69" from="C4C3" to="F3F4"/>
+    <trip id="38" depart="2.76" from="F0F1" to="B4A4"/>
+    <trip id="39" depart="2.84" from="D0C0" to="B1B2"/>
+    <trip id="40" depart="2.91" from="F2E2" to="F0E0"/>
+    <trip id="41" depart="2.98" from="B5A5" to="D4D3"/>
+    <trip id="42" depart="3.05" from="D3D4" to="B0C0"/>
+    <trip id="43" depart="3.13" from="E2E3" to="D1D0"/>
+    <trip id="44" depart="3.20" from="E3D3" to="D1C1"/>
+    <trip id="45" depart="3.27" from="A1A0" to="F2F3"/>
+    <trip id="46" depart="3.34" from="F0F1" to="E4E5"/>
+    <trip id="47" depart="3.42" from="B5B4" to="A2A3"/>
+    <trip id="48" depart="3.49" from="F0F1" to="F3F2"/>
+    <trip id="49" depart="3.56" from="A3B3" to="C5C4"/>
+    <trip id="50" depart="3.64" from="A3A2" to="E2E3"/>
+    <trip id="51" depart="3.71" from="E2E3" to="A5B5"/>
+    <trip id="52" depart="3.78" from="C5B5" to="D1D2"/>
+    <trip id="53" depart="3.85" from="B4A4" to="F0E0"/>
+    <trip id="54" depart="3.93" from="B2B1" to="B5C5"/>
+    <trip id="55" depart="4.00" from="F5F4" to="D4D5"/>
+</routes>
