@@ -20,11 +20,11 @@ This repository bridges **quantum circuit simulation**, **automated formal secur
 
 ### ✨ Key Highlights
 
-- ⚛️ **Quantum Cryptographic Engine:** Full Qiskit-backed implementation of Pauli transformations, Bell-state entanglement, quantum teleportation, BB84 QKD, swap tests, and batch aggregate verification.
-- 🛡️ **Multi-Layer Security Validation:** Verified against **11 classical & quantum attacks** (100% blocked) and formally proven in **Scyther** (**17/17 claims verified** across up to 2.18M explored states).
-- ⚡ **Low Overhead at Scale:** Achieves **0.024 ms** signing, **2.60 ms** batch verification for 100 signatures, and **778 bytes** communication overhead—outperforming prior state-of-the-art schemes by up to **42.4%**.
-- 🚘 **Realistic VANET & Mobility Simulation:** 46-OBU IEEE 802.11p (DSRC) simulation in **OMNeT++** with optional **hardened entanglement-check mode** and **Level-1 Eclipse SUMO** vehicular velocity traces.
-- 📊 **One-Command Reproducibility:** Automated pipeline (`run_all.py`) regenerating unit tests, attack reports, formal proofs, benchmark tables, and publication-ready figures.
+- **Quantum Cryptographic Engine:** Full Qiskit-backed implementation of Pauli transformations, Bell-state entanglement, quantum teleportation, BB84 QKD, swap tests, and batch aggregate verification.
+- **Multi-Layer Security Validation:** Verified against **11 classical & quantum attacks** (100% blocked) and formally proven in **Scyther** (**17/17 claims verified** across up to 2.18M explored states).
+- **Low Overhead at Scale:** Achieves **0.024 ms** signing, **2.60 ms** batch verification for 100 signatures, and **778 bytes** communication overhead—outperforming prior state-of-the-art schemes by up to **42.4%**.
+- **Realistic VANET & Mobility Simulation:** 46-OBU IEEE 802.11p (DSRC) simulation in **OMNeT++** with optional **hardened entanglement-check mode** and **Level-1 Eclipse SUMO** vehicular velocity traces.
+- **One-Command Reproducibility:** Automated pipeline (`run_all.py`) regenerating unit tests, attack reports, formal proofs, benchmark tables, and publication-ready figures.
 
 ---
 
@@ -68,10 +68,10 @@ This repository bridges **quantum circuit simulation**, **automated formal secur
 
 ## 🔐 Protocol Workflow
 
-1. **🔑 Setup (Algorithm 1):** The TA generates private keys $K_{\text{priv},i} = \{a_i, b_i, c_i\}$ and public keys $K_{\text{pub},i} = f(a_i, b_i, c_i)$ via a quantum one-way function, then distributes entangled pairs across TA $\leftrightarrow$ OBU and OBU $\leftrightarrow$ RSU.
-2. **✍️ Signing (Algorithm 2):** Each OBU prepares $\vert{}\phi_i\rangle = \vert{}m_i\rangle \otimes \vert{}\alpha_i\rangle$ where $\vert{}\alpha_i\rangle = \sigma_x^{a_i}\sigma_z^{b_i}\sigma_x^{c_i}\vert{}0\rangle$, producing the quantum signature $\vert{}S_i\rangle = T_i(\vert{}m_i\rangle) = E(a_i \oplus b_i) \otimes F(b_i \oplus c_i)$.
-3. **📦 Aggregation (Algorithm 3):** The RSU combines $k$ individual signatures into a single aggregate state $\vert{}S_{\text{agg}}\rangle = \bigotimes_{i=1}^k \vert{}S_i\rangle$ (or compressed form).
-4. **✅ Batch Verification (Algorithm 4):** The TA/CSP applies the inverse transform $T_i^{-1}(\vert{}S_i\rangle) \stackrel{?}{=} \vert{}m_i\rangle$ across the batch, accepting the aggregate if and only if every constituent signature validates.
+1. **Setup (Algorithm 1):** The TA generates private keys $K_{\text{priv},i} = \{a_i, b_i, c_i\}$ and public keys $K_{\text{pub},i} = f(a_i, b_i, c_i)$ via a quantum one-way function, then distributes entangled pairs across TA $\leftrightarrow$ OBU and OBU $\leftrightarrow$ RSU.
+2. **Signing (Algorithm 2):** Each OBU prepares $\vert{}\phi_i\rangle = \vert{}m_i\rangle \otimes \vert{}\alpha_i\rangle$ where $\vert{}\alpha_i\rangle = \sigma_x^{a_i}\sigma_z^{b_i}\sigma_x^{c_i}\vert{}0\rangle$, producing the quantum signature $\vert{}S_i\rangle = T_i(\vert{}m_i\rangle) = E(a_i \oplus b_i) \otimes F(b_i \oplus c_i)$.
+3. **Aggregation (Algorithm 3):** The RSU combines $k$ individual signatures into a single aggregate state $\vert{}S_{\text{agg}}\rangle = \bigotimes_{i=1}^k \vert{}S_i\rangle$ (or compressed form).
+4. **Batch Verification (Algorithm 4):** The TA/CSP applies the inverse transform $T_i^{-1}(\vert{}S_i\rangle) \stackrel{?}{=} \vert{}m_i\rangle$ across the batch, accepting the aggregate if and only if every constituent signature validates.
 
 ---
 
@@ -190,7 +190,7 @@ For animated GUI mode (`run_gui.cmd` / `run_gui.sh`) and manual MinGW build step
 
 ## 📚 Detailed Documentation
 
-- 📓 **[`project_results.ipynb`](project_results.ipynb):** Interactive notebook showcasing live execution outputs and generated plots.
-- 📡 **[`omnetpp/README.md`](omnetpp/README.md):** Deep dive into the DSRC channel model, hardened entanglement-check mode, and SUMO trace integration.
+- **[`project_results.ipynb`](project_results.ipynb):** Interactive notebook showcasing live execution outputs and generated plots.
+- **[`omnetpp/README.md`](omnetpp/README.md):** Deep dive into the DSRC channel model, hardened entanglement-check mode, and SUMO trace integration.
 
 
